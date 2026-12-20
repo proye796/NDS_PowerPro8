@@ -1,4 +1,4 @@
-# 파워프로군 포켓 8 NDS 한국어 패치 v1.0.1
+# 파워프로군 포켓 8 NDS 한국어 패치 v1.0.2
 
 배포일　2026-12-20\
 대상　일본판 `AP8J` 리비전 0, 32 MiB
@@ -17,16 +17,18 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---:|---|
-| PowerProKunPocket8-KO-v1.0.1.nds | 33,554,432 | 83356b4f892ba01bdeb1179026135761672882176c0fb3948920d13fb7b6ad58 |
+| PowerProKunPocket8-KO-v1.0.2.nds | 33,554,432 | 62df8afb56d36af7faa4db2875d46da463cf21bfaf6cf38578e6a7bd2bde03ac |
 
-결과 SHA-1　`6743f0088fe91fdb7f024a6e7c61fb67950dd65d`
+결과 SHA-1　`c5514b0e485ce0107b8d8b3f81170aca59a63e40`
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---:|---|
-| [PowerProKunPocket8-KO-v1.0.1.zip](PowerProKunPocket8-KO-v1.0.1.zip) | 2,153,872 | 2362499a6ab088c4e178031b472603275a898c4eb0dfa218061f509b2af71f78 |
-| [PowerProKunPocket8-KO-v1.0.1.bps](PowerProKunPocket8-KO-v1.0.1.bps) | 2,340,459 | f553b804ba4de0140ac37ddd60e870a0c0cac9c3c6f3e1e5e0ab4240af362ef0 |
+| [PowerProKunPocket8-KO-v1.0.2.zip](PowerProKunPocket8-KO-v1.0.2.zip) | 2,154,232 | 6124010168bc2778016271edde39bf64c60d1ad7a62898ef894dcb52695dfd50 |
+| [PowerProKunPocket8-KO-v1.0.2.bps](PowerProKunPocket8-KO-v1.0.2.bps) | 2,340,986 | a38f4aa84a9f3c57a923ffb144782f45ff04c57eb65fad6d3e3ac7ece0a32db1 |
+
+ZIP에는 BPS 패치, 적용 스크립트(`apply_patch.py`, `bps.py`), 설명서(`README.txt`), 파일 정보(`manifest.json`)와 글꼴 라이선스가 들어 있습니다. 별도 BPS 파일은 ZIP 안의 패치와 같습니다. [SHA256SUMS.txt](SHA256SUMS.txt)로 배포 파일을 확인할 수 있습니다.
 
 ## 추가 기능 및 원작 오류 수정
 
