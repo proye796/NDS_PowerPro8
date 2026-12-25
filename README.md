@@ -1,6 +1,6 @@
-# 파워프로군 포켓 8 NDS 한국어 패치 v1.0.3.1
+# 파워프로군 포켓 8 NDS 한국어 패치 v1.0.3.2
 
-배포일　2026-12-20\
+배포일　2026-12-26\
 대상　일본판 `AP8J` 리비전 0, 32 MiB
 
 배포 ZIP에는 원본 ROM과 패치 완료 ROM이 들어 있지 않습니다. 정품에서 추출한 일본판 NDS ROM이 필요합니다. 아래 표의 SHA-256과 일치하는 원본에 적용하세요.
@@ -17,20 +17,15 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---:|---|
-| PowerProKunPocket8-KO-v1.0.3.1.nds | 33,554,432 | 742f88cc3b75fb8d7ac5a024f6582477b63f263d942efafec309cb9bd016fc2f |
+| PowerProKunPocket8-KO-v1.0.3.2.nds | 33,554,432 | 52ce045889a85c8d983017ccfcb1c973653bf43c8309d25e0e757eeef41fd5f2 |
 
-결과 SHA-1　`6124f8e02f24ce0d94941a2b8cfd44d44e9dfc49`
+결과 SHA-1　`1856867b187d51f4502e2cf9c8a97cc0c69d0c71`
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---:|---|
-| [PowerProKunPocket8-KO-v1.0.3.1.zip](PowerProKunPocket8-KO-v1.0.3.1.zip) | 2,153,517 | 111cad6d872f7eea920746e20d446a6d168c582c5df4d7233341492438a09900 |
-| [PowerProKunPocket8-KO-v1.0.3.1.bps](PowerProKunPocket8-KO-v1.0.3.1.bps) | 2,340,123 | 61c2ef30e7733fb7ac025828c752260cafb1c48c4d104f817139a3046ab824b2 |
+| [PowerProKunPocket8-KO-v1.0.3.2.zip](PowerProKunPocket8-KO-v1.0.3.2.zip) | 2,153,931 | 93ef941fbcc2065aabc942856b5873fb1a7e31cf722a22b9afba525966e806ef |
+| [PowerProKunPocket8-KO-v1.0.3.2.bps](PowerProKunPocket8-KO-v1.0.3.2.bps) | 2,340,527 | 98fbd8f2e95c3a9c21672e6974dbeee10c5deddcfee6f940444715f73f40fbfb |
 
 ZIP에는 BPS 패치, 적용 스크립트(`apply_patch.py`, `bps.py`), 설명서(`README.txt`), 파일 정보(`manifest.json`)와 글꼴 라이선스가 들어 있습니다. 별도 BPS 파일은 ZIP 안의 패치와 같습니다. [SHA256SUMS.txt](SHA256SUMS.txt)로 배포 파일을 확인할 수 있습니다.
-
-## 추가 기능 및 원작 오류 수정
-
-- 선수 등록 시 빈칸을 찾는 처리, 이벤트·공부로 구속이 오를 때의 어깨 능력 반영, 쇼와편 투수의 초기 능력 설정을 수정했습니다.
-- 사운드 모드에서 라디카세가 멈추는 현상과 관련된 처리도 수정했습니다. 플레이 중 해결 여부는 확인하지 못했습니다.
